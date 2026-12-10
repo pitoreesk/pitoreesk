@@ -1,82 +1,49 @@
-<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070913"/>
-      <stop offset="50%" stop-color="#0D1326"/>
-      <stop offset="100%" stop-color="#090D1C"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080512"/>
+      <stop offset="55%" stop-color="#110922"/>
+      <stop offset="100%" stop-color="#180C2E"/>
     </linearGradient>
-    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 120) rotate(20) scale(420 220)">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    <radialGradient id="auraMain" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 120) rotate(165) scale(520 260)">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#4C1D95" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#080512" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 210) rotate(-15) scale(380 200)">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    <radialGradient id="auraLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 210) scale(340 160)">
+      <stop offset="0%" stop-color="#6D28D9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#080512" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="accentLine" x1="80" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="60%" stop-color="#818CF8"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    <linearGradient id="barGrad" x1="0" y1="68" x2="0" y2="174" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.45"/>
-    </pattern>
+    <linearGradient id="markGrad" x1="940" y1="54" x2="1110" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D8B4FE" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.22"/>
+    </linearGradient>
   </defs>
 
-  <!-- Base & Grid -->
-  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
-  <rect width="1200" height="300" rx="18" fill="url(#glowCyan)"/>
-  <rect width="1200" height="300" rx="18" fill="url(#glowViolet)"/>
-  <rect x="1" y="1" width="1198" height="298" rx="17" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- Deep obsidian-purple canvas matching pitoresk.dev (#080512) -->
+  <rect width="1200" height="240" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="240" rx="14" fill="url(#auraMain)"/>
+  <rect width="1200" height="240" rx="14" fill="url(#auraLeft)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="13.25" stroke="#2D1B4E" stroke-width="1.5"/>
 
-  <!-- Left decorative terminal dots -->
-  <circle cx="88" cy="48" r="5" fill="#F43F5E" fill-opacity="0.85"/>
-  <circle cx="106" cy="48" r="5" fill="#FBBF24" fill-opacity="0.85"/>
-  <circle cx="124" cy="48" r="5" fill="#34D399" fill-opacity="0.85"/>
-  <text x="146" y="52" fill="#64748B" font-family="Consolas, 'Courier New', monospace" font-size="13">pitoresk.dev ~ open-source</text>
+  <!-- Minimal left vertical accent rule -->
+  <rect x="76" y="72" width="3" height="96" rx="1.5" fill="url(#barGrad)"/>
 
-  <!-- Main Heading -->
-  <text x="84" y="128" fill="#F8FAFC" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="4">PITORESK</text>
-  <rect x="84" y="144" width="440" height="3" rx="1.5" fill="url(#accentLine)"/>
+  <!-- Clean editorial typography -->
+  <text x="104" y="124" fill="#F5F3FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="5">pitoresk</text>
+  <text x="106" y="160" fill="#A78BFA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="1.6">systems  ·  game servers  ·  reverse engineering</text>
 
-  <!-- Subtitle -->
-  <text x="84" y="182" fill="#CBD5E1" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="20" font-weight="500">
-    Game Server Architecture · Reverse Engineering · Systems &amp; VDS Automation
-  </text>
-
-  <!-- Pills -->
-  <g font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13" font-weight="600">
-    <rect x="84" y="212" width="96" height="32" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.55"/>
-    <text x="132" y="233" text-anchor="middle" fill="#7DD3FC">Go 1.25+</text>
-
-    <rect x="192" y="212" width="132" height="32" rx="16" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.55"/>
-    <text x="258" y="233" text-anchor="middle" fill="#C7D2FE">PostgreSQL 17</text>
-
-    <rect x="336" y="212" width="108" height="32" rx="16" fill="#0F172A" stroke="#34D399" stroke-opacity="0.55"/>
-    <text x="390" y="233" text-anchor="middle" fill="#6EE7B7">C# / .NET</text>
-
-    <rect x="456" y="212" width="154" height="32" rx="16" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.55"/>
-    <text x="533" y="233" text-anchor="middle" fill="#FDE68A">Wire Protocols</text>
-
-    <rect x="622" y="212" width="142" height="32" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
-    <text x="693" y="233" text-anchor="middle" fill="#BAE6FD">Windows VDS</text>
+  <!-- Subtle architectural geometric emblem on right -->
+  <g opacity="0.9">
+    <rect x="978" y="64" width="112" height="112" rx="22" transform="rotate(14 1034 120)" stroke="url(#markGrad)" stroke-width="1.4"/>
+    <rect x="994" y="80" width="80" height="80" rx="16" transform="rotate(-10 1034 120)" stroke="#A855F7" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="1034" y="133" text-anchor="middle" fill="#E9D5FF" fill-opacity="0.88" font-family="'Segoe UI', Georgia, serif" font-size="38" font-weight="600" letter-spacing="1">p.</text>
   </g>
 
-  <!-- Right side geometric network motif -->
-  <g stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5">
-    <line x1="940" y1="88" x2="1055" y2="128"/>
-    <line x1="1055" y1="128" x2="1110" y2="215"/>
-    <line x1="940" y1="88" x2="905" y2="195"/>
-    <line x1="905" y1="195" x2="1055" y2="128"/>
-    <line x1="905" y1="195" x2="1110" y2="215"/>
-    <line x1="1055" y1="128" x2="1125" y2="78"/>
-  </g>
-  <g>
-    <circle cx="940" cy="88" r="7" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5"/>
-    <circle cx="1055" cy="128" r="10" fill="#0F172A" stroke="#818CF8" stroke-width="2.5"/>
-    <circle cx="1110" cy="215" r="7" fill="#0F172A" stroke="#34D399" stroke-width="2.5"/>
-    <circle cx="905" cy="195" r="6" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
-    <circle cx="1125" cy="78" r="5" fill="#0F172A" stroke="#FBBF24" stroke-width="2"/>
-  </g>
+  <!-- Quiet domain signature -->
+  <text x="1128" y="212" text-anchor="end" fill="#7E69A3" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="1">pitoresk.dev</text>
 </svg>
