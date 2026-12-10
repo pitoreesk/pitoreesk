@@ -27,6 +27,7 @@ Merhaba, ben **Pitoresk**. Oyun sunucusu mimarileri, ikili ağ protokolü tersin
 | **[`WolfTeam2013-Server`](https://github.com/pitoreesk/WolfTeam2013-Server)** | `Go` · `PostgreSQL 17` · `Docker` | **2013 TR** ve **Eylül 2012 TR** istemcilerini tek çekirdekte destekleyen özel sunucu yığını ve 48 SQL migrasyonu. |
 | **[`WolfTeam2016-Server`](https://github.com/pitoreesk/WolfTeam2016-Server)** | `Go` · `PostgreSQL 17` · `IIS` | **2016 TR** oyun sunucusu (`wtserver`), yönetim paneli (`wtpanel`), oyuncu web portalı (`wtsite`) ve 39 SQL migrasyonu. |
 | **[`WolfTeam-Universal-Launcher`](https://github.com/pitoreesk/WolfTeam-Universal-Launcher)** | `C#` · `.NET 4.x` · `WinForms` | **2012 / 2013 / 2016 TR** tek arayüzlü başlatıcı (Avital HTTP `206`, Loopback Broker Relay, `/register` ve canlı oyuncu sayacı). |
+| **[`WolfTeam-Dat-Editor`](https://github.com/pitoreesk/WolfTeam-Dat-Editor)** | `C#` · `.NET 4.x` · `CLI` | `shopdata.dat` (`326`/`350` B) ve `setitemdata.dat` (`140` B) için kayıpsız görsel/CLI katalog düzenleyici ve CSV/JSON aktarıcı. |
 | **[`WolfTeam-Protocol-Docs`](https://github.com/pitoreesk/WolfTeam-Protocol-Docs)** | `Markdown` · `Python` | Modifiye Blowfish, dinamik AES-128-ECB, Blowfish UDP, LithTech `0x0000FFCC`, oda bazlı NAT Relay ve `.dat` katalog spesifikasyonları. |
 
 ---
